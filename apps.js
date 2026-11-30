@@ -1,0 +1,12 @@
+// Lista dos web apps. Para incluir um novo, acrescente um item aqui (e mude CACHE em sw.js).
+// path: pasta do app em hdbjogo.github.io (o ícone vem de lá: <path>/icon-192.png)
+window.APPS = [
+  { path: "scale-helper", name: "Scale Helper", tag: "Música",
+    desc: "Escalas, acordes, afinador e metrônomo para violão, guitarra, ukulele, cavaquinho, baixo, teclado e ocarina." },
+  { path: "quadrajelly", name: "QuadraJelly", tag: "Jogo",
+    desc: "Peças de gelatina que caem, amassam e se encaixam. Complete as linhas. Tem modo VS." },
+  { path: "gemas", name: "Gemas do Ik", tag: "Jogo",
+    desc: "Junte 3 ou mais pedras iguais. Sequências maiores e cascatas valem mais." },
+  { path: "sudoku", name: "Sudoku do Ik", tag: "Jogo",
+    desc: "Sudoku com notas, dicas e recordes, em 4 níveis que se resolvem só com lógica." },
+];
