@@ -2,7 +2,7 @@
 // path: pasta do app em hdbjogo.github.io (o ícone vem de lá: <path>/icon-192.png)
 window.APPS = [
   { path: "scale-helper", name: "Scale Helper", tag: "Música",
-    desc: "Escalas, acordes, afinador e metrônomo para violão, guitarra, ukulele, cavaquinho, baixo, teclado e ocarina." },
+    desc: "Escalas, acordes, bateria, afinador e metrônomo para violão, guitarra, ukulele, cavaquinho, baixo, teclado e ocarina." },
   { path: "quadrajelly", name: "QuadraJelly", tag: "Jogo",
     desc: "Peças de gelatina que caem, amassam e se encaixam. Complete as linhas. Tem modo VS." },
   { path: "gemas", name: "Gemas do Ik", tag: "Jogo",

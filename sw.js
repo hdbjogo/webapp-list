@@ -1,6 +1,6 @@
 // Offline: guarda a lista e os ícones dos apps (vêm do mesmo site). Abre do cache na hora e atualiza
 // por trás quando há internet. Mude CACHE ao publicar mudanças.
-const CACHE = "webapp-list-v1";
+const CACHE = "webapp-list-v2";
 const FILES = ["./", "index.html", "apps.js", "manifest.webmanifest", "icon-192.png", "icon-512.png", "apple-touch-icon.png"];
 
 self.addEventListener("install", (e) => {
