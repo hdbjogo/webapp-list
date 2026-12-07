@@ -1,5 +1,5 @@
 // Offline: guarda os arquivos do app para abrir sem internet. Mude CACHE ao publicar mudanças.
-const CACHE = "webapp-list-v3";
+const CACHE = "webapp-list-v4";
 const FILES = ["./", "index.html", "apps.js", "manifest.webmanifest", "icon-192.png", "icon-512.png", "apple-touch-icon.png"];
 
 self.addEventListener("install", (e) => {

@@ -9,4 +9,6 @@ window.APPS = [
     desc: "Junte 3 ou mais pedras iguais. Sequências maiores e cascatas valem mais." },
   { path: "sudoku", name: "Sudoku do Ik", tag: "Jogo",
     desc: "Sudoku com notas, dicas e recordes, em 4 níveis que se resolvem só com lógica." },
+  { path: "labirinto", name: "Labirinto do Ik", tag: "Jogo",
+    desc: "Incline o tabuleiro de madeira e leve a bolinha até o buraco dourado sem cair nos outros. 4 níveis, 40 fases." },
 ];

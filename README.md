@@ -4,7 +4,7 @@ Lista dos web apps, com link para abrir cada um. Também é um PWA: dá para ins
 
 **Abrir:** https://hdbjogo.github.io/webapp-list/
 
-Apps na lista: Scale Helper, QuadraJelly, Gemas do Ik e Sudoku do Ik.
+Apps na lista: Scale Helper, QuadraJelly, Gemas do Ik, Sudoku do Ik e Labirinto do Ik.
 
 **Adicionar um app:** acrescente um item em `apps.js` (`path` é a pasta do app em hdbjogo.github.io; o ícone vem de `<path>/icon-192.png`) e mude `CACHE` em `sw.js`.
 
