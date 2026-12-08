@@ -11,4 +11,6 @@ window.APPS = [
     desc: "Sudoku com notas, dicas e recordes, em 4 níveis que se resolvem só com lógica." },
   { path: "labirinto", name: "Labirinto do Ik", tag: "Jogo",
     desc: "Incline o tabuleiro de madeira e leve a bolinha até o buraco dourado sem cair nos outros. 4 níveis, 40 fases." },
+  { path: "travessia", name: "Travessia do Ik", tag: "Jogo",
+    desc: "Atravesse a rua com um gatinho (escolha a raça) e leve os filhotes perdidos de volta para casa." },
 ];
