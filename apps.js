@@ -13,4 +13,6 @@ window.APPS = [
     desc: "Incline o tabuleiro de madeira e leve a bolinha até o buraco dourado sem cair nos outros. 4 níveis, 40 fases." },
   { path: "travessia", name: "Travessia do Ik", tag: "Jogo",
     desc: "Atravesse a rua com um gatinho (escolha a raça) e leve os filhotes perdidos de volta para casa." },
+  { path: "catwars", name: "CatWars", tag: "Jogo",
+    desc: "Estratégia com gatinhos, das Cavernas à Era do Éter. Contra o computador ou com amigos, pelo código da sala. No PC, com mouse e teclado." },
 ];
