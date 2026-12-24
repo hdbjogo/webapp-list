@@ -15,4 +15,6 @@ window.APPS = [
     desc: "Atravesse a rua com um gatinho (escolha a raça) e leve os filhotes perdidos de volta para casa." },
   { path: "catwars", name: "CatWars", tag: "Jogo",
     desc: "Estratégia com gatinhos, das Cavernas à Era do Éter. Contra o computador ou com amigos, pelo código da sala. No PC, com mouse e teclado." },
+  { path: "A-cidade-onde-o-tempo-parou-jogo", name: "A Cidade Onde o Tempo Parou", tag: "Jogo",
+    desc: "Um relojoeiro, uma cidade submersa e um relógio que ainda anda. Aventura com quebra-cabeças, sobre tempo e saudade. Melhor com fone." },
 ];
